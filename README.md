@@ -1,7 +1,7 @@
 
 # 👋 Hi, I'm Anjith A
 
-### Cybersecurity Enthusiast | Ethical Hacking | Information Security
+### Aspiring Cybersecurity Professional | Penetration Testing | Network Security | Information Security
 
 I'm a Computer Science Engineering graduate passionate about cybersecurity, ethical hacking, and digital security. I enjoy exploring security concepts, understanding vulnerabilities, and developing practical skills through hands-on cybersecurity labs and challenges.
 
