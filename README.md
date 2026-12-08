@@ -51,7 +51,7 @@ To develop into a skilled cybersecurity professional, strengthen my expertise in
 ## 📫 Connect With Me
 
 - **GitHub:** [Anjith A](https://github.com/YOUR_USERNAME)
-- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Connect with me](www.linkedin.com/in/anjith-a-)
 
 ---
 
