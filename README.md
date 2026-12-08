@@ -1,46 +1,60 @@
 
 # 👋 Hi, I'm Anjith A
 
-### Aspiring Cybersecurity Professional | Penetration Testing | Network Security | Information Security
+### 🔐 Cybersecurity Enthusiast | Aspiring Penetration Tester
 
-I'm a Computer Science Engineering graduate passionate about cybersecurity, ethical hacking, and digital security. I enjoy exploring security concepts, understanding vulnerabilities, and developing practical skills through hands-on cybersecurity labs and challenges.
-
-My focus is on building a strong foundation in cybersecurity through continuous learning, practical experimentation, and problem-solving.
+I'm a Computer Science Engineering graduate passionate about cybersecurity, ethical hacking, and penetration testing. I enjoy exploring vulnerabilities, analysing security threats, and developing practical skills through hands-on security labs and challenges.
 
 ---
 
-### 🔐 Areas of Interest
+## 🛠️ Technical Skills
 
-- Ethical Hacking & Penetration Testing
+### 💻 Operating Systems
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### 🔎 Security Tools
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge&logo=target&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Gobuster](https://img.shields.io/badge/Gobuster-333333?style=for-the-badge)
+
+### 🌐 Security Domains
+- Web Application Security
 - Network Security
+- Penetration Testing
 - Vulnerability Assessment
 - Security Operations (SOC)
-- Linux & Windows Security
-- Web Application Security
+- Ethical Hacking
 
-### 🛠️ Tools & Technologies
+### 🧪 Learning Platforms
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+![PortSwigger](https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
 
-- **Operating Systems:** Kali Linux, Windows, Linux
-- **Security Tools:** Nmap, Burp Suite, Wireshark, Metasploit
-- **Learning Platforms:** TryHackMe, PortSwigger
-- **Core Knowledge:** Networking, TCP/IP, DNS, HTTP/HTTPS
-
-### 🧪 Practical Learning
-
+### 🏆 Practical Experience
 - Hands-on cybersecurity labs
 - Capture The Flag (CTF) participation
+- Network reconnaissance and scanning
 - Web application security testing
-- Network reconnaissance and security analysis
-
-### 🎯 Career Objective
-
-To grow as a cybersecurity professional, continuously strengthen my technical expertise, and contribute to identifying security vulnerabilities and protecting digital environments.
+- Vulnerability identification and analysis
 
 ---
 
-### 📫 Connect With Me
+## 🎯 Career Objective
 
-- **GitHub:** Anjith A
-- **Interests:** Cybersecurity | Ethical Hacking | Information Security
+To develop into a skilled cybersecurity professional, strengthen my expertise in offensive security, and contribute to identifying vulnerabilities and securing digital environments.
 
-*Learn • Explore • Secure • Repeat*
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** [Anjith A](https://github.com/YOUR_USERNAME)
+- **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL)
+
+---
+
+<p align="center">
+  <b>🔐 Learn | Explore | Analyse | Secure</b>
+</p>
