@@ -64,18 +64,13 @@ My goal is to continuously strengthen my technical knowledge and practical exper
 
 Aspiring to build a career in cybersecurity with a focus on penetration testing, vulnerability assessment, and information security. Committed to continuous learning, practical experimentation, and contributing to safer digital environments.
 
----
+----
 
 ## 📫 Connect With Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/anjith-a/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-</a>
+  <a href="https://www.linkedin.com/in/anjith-a-/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
----
-
-<p align="center">
-  <b>🔐 Learn | Explore | Analyse | Secure</b>
-</p>
